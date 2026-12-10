@@ -72,6 +72,7 @@ if __name__ == "__main__":
                 ]
             except ValueError:
                 print("\n")
+                continue
 
             # Check if the input contains exactly 4 numbers
             if len(user_guesses) == 4 and all(0 <= num <= 9 for num in user_guesses):
@@ -122,5 +123,4 @@ if __name__ == "__main__":
                     for j in range(0, 4):
                         print(f" {hints[j]}", end="")
 
-
-display()
+    display()
